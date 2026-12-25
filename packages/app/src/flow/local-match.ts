@@ -63,6 +63,7 @@ export class LocalMatchFlow {
         hud.hide();
         inMatchButtons.hideAll();
         touchControls.hide();
+        this.ctx.controlsHint.dispose();
         audio.play('match_end');
         resumeLobbyMusic(audio);
         if (isTimedBrawl(settings) && leaderboard) {
