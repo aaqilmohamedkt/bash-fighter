@@ -315,6 +315,7 @@ export class OnlineMatchFlow {
       gaveInput: netMatch?.hasGivenInput() ?? false,
     });
     this.ctx.attackHint.dismiss();
+    this.ctx.controlsHint.dispose();
     this.clearSpectateStallTimer();
     // The sim has genuinely finished in every branch below (resolved
     // or an abandoned teardown) -- resume here once, rather than in
